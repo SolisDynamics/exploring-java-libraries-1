@@ -15,6 +15,14 @@
 ---
 
 
+> ### 🔥 Black Friday & Cyber Monday Deal — 50% OFF (Until Dec 10, 2026)
+> Get **Exploring Java Libraries: A Developer's Guide (Volume 1)** for **$10.00** (regularly $19.99) — practical coverage of **250 Java libraries** for Core Systems, NIO, Concurrency, and JVM internals.
+>
+> * 👉 **[Buy on Leanpub ($10.00 — 50% OFF Auto-Applied)](https://leanpub.com/java-libraries-guide-1/c/BLACKFRIDAY50)**
+> * 👉 **[Buy on Gumroad ($10.00 — Code: `BLACKFRIDAY50`)](https://solisdynamics.gumroad.com/l/java-libraries-guide-1)**
+> * 🤝 *Want to share this guide? [Join the Affiliate Program (30% commission)](https://solisdynamics.gumroad.com/affiliates)*
+
+
 ### Real-World Java Code & Companion Resources
 
 Practical Java examples covering **core libraries, concurrency, file systems, and runtime behavior**, designed for developers who want to master Java beyond theory.
